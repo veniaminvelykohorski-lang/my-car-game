@@ -1,0 +1,99 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://endjdjdjxbdhdux.github.io/Tri-gonkid/?v=4002
+Subject: TRI-GONKI 4.0
+Date: Wed, 09 Dec 2026 14:12:26 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+type="text/html";
+boundary="----MultipartBoundary--ZT1x0rec5x6TkHIgog03GJioLSnHvtilC7FfZwP7Z2----"
+
+------MultipartBoundary--ZT1x0rec5x6TkHIgog03GJioLSnHvtilC7FfZwP7Z2----
+Content-Type: text/html
+Content-ID: frame-94D3F13625B5A56A987B1855AE73BE9C@mhtml.blink
+Content-Transfer-Encoding: binary
+Content-Location: https://endjdjdjxbdhdux.github.io/Tri-gonkid/?v=4002
+
+<!DOCTYPE html><html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-aaa015e7-864f-4e3d-b9f0-9d1e50887ba0@mhtml.blink" />  <meta name="viewport" content="width=device-width,initial-scale=1">  
+<title>TRI-GONKI 4.0</title>  </head>  
+<body>  <div id="menu" class="page">  
+<p>VERSION 4.0</p>  
+<h1>🏁 TRI-GONKI</h1>  
+<div class="logo">🏎️</div>  
+<button class="main menuButton" data-t="play">▶ ИГРАТЬ</button>  
+<button class="menuButton" data-t="garage">🏎️ ГАРАЖ</button>  
+<button class="menuButton" data-t="records">🏆 РЕКОРДЫ</button>  
+<button class="menuButton" data-t="settings">⚙️ НАСТРОЙКИ</button>  
+<select id="lang">  
+<option value="ru">🇷🇺 Русский</option>  
+<option value="de">🇩🇪 Deutsch</option>  
+<option value="en">🇬🇧 English</option>  
+</select>  
+</div>  <div id="garage" class="page">  
+<h1 data-t="garage">🏎️ ГАРАЖ</h1>  
+<canvas id="preview" width="160" height="220"></canvas>  
+<div>  
+<button>◀</button>  
+<span id="carName">Формула-1</span>  
+<button>▶</button>  
+</div>  
+<p data-t="color">Цвет машины</p>  
+<div id="palette"><button class="paint" style="background: rgb(0, 207, 255);"></button><button class="paint" style="background: rgb(255, 52, 52);"></button><button class="paint" style="background: rgb(56, 220, 104);"></button><button class="paint" style="background: rgb(255, 204, 0);"></button><button class="paint" style="background: rgb(170, 85, 255);"></button><button class="paint" style="background: rgb(255, 255, 255);"></button><button class="paint" style="background: rgb(37, 37, 37);"></button><button class="paint" style="background: rgb(255, 101, 181);"></button></div>  
+<button data-t="back">НАЗАД</button>  
+</div>  <div id="records" class="page">  
+<h1 data-t="records">🏆 РЕКОРДЫ</h1>  
+<p id="recordText"></p>  
+<button data-t="back">НАЗАД</button>  
+</div>  <div id="settings" class="page">  
+<h1 data-t="settings">⚙️ НАСТРОЙКИ</h1>  
+<p data-t="difficulty">Сложность</p>  
+<button data-t="easy">Легко</button>  
+<button data-t="normal">Нормально</button>  
+<button data-t="hard">Сложно</button>  
+<p id="level">✓ Нормально</p>  
+<button data-t="back">НАЗАД</button>  
+</div>  <div id="gamePage" class="page">  
+<h1>🏁 TRI-GONKI 4.0</h1>  
+<div id="info"></div>  
+<canvas id="game" width="320" height="440"></canvas>  
+<p id="msg"></p>  
+<button>◀</button>  
+<button id="pauseBtn">⏸</button>  
+<button>▶</button>  
+<div>  
+<button data-t="restart">🔄 Заново</button>  
+<button data-t="menu">🏠 Меню</button>  
+</div>  
+</div>  </body></html>   
+------MultipartBoundary--ZT1x0rec5x6TkHIgog03GJioLSnHvtilC7FfZwP7Z2----   
+Content-Type: text/css   
+Content-Transfer-Encoding: binary   
+Content-Location: cid:css-aaa015e7-864f-4e3d-b9f0-9d1e50887ba0@mhtml.blink   @charset "utf-8";
+
+- { box-sizing: border-box; touch-action: manipulation; }
+
+body { margin: 0px; background: rgb(16, 23, 34); color: white; text-align: center; font-family: Arial; }
+
+h1 { color: rgb(84, 234, 255); font-style: italic; }
+
+button, select { background: rgb(38, 59, 84); color: white; border: 1px solid rgb(84, 234, 255); border-radius: 12px; padding: 12px 18px; font-size: 18px; margin: 5px; }
+
+.main { background: rgb(84, 234, 255); color: rgb(16, 23, 34); font-weight: bold; }
+
+.menuButton { display: block; width: 85%; max-width: 320px; margin: 12px auto; }
+
+canvas { width: 94%; max-width: 360px; max-height: 58vh; object-fit: contain; border-radius: 15px; }
+
+.page { display: none; }
+
+#menu { display: block; padding-top: 20px; }
+
+.logo { font-size: 80px; margin: 20px; }
+
+#palette { max-width: 300px; margin: auto; }
+
+.paint { width: 52px; height: 52px; border: 2px solid white; }
+
+#preview { width: 160px; height: 220px; }
+
+#info { line-height: 1.8; }
+------MultipartBoundary--ZT1x0rec5x6TkHIgog03GJioLSnHvtilC7FfZwP7Z2------
